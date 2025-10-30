@@ -1,6 +1,4 @@
-.
-
-🗓️ Event Management System – Django REST Framework
+Event Management System – Django REST Framework
 📘 Overview
 
 This project is a RESTful Event Management API built with Django and Django REST Framework (DRF).
